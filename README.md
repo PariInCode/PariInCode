@@ -2,6 +2,7 @@
 👋 Hi, I'm  PARI!<br>🚀 A passionate MERN Stack Developer who loves building full-stack web applications with MongoDB, Express.js, React, and Node.js.<br>🤖 Currently exploring the world of Artificial Intelligence — learning and integrating AI into modern web solutions.<br>💡 Always curious, always building.
 
 
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pari) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/parisaxena713) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parisaxena713@gmail.com) 
 
